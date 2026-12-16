@@ -4,3 +4,4 @@
 [submodule "RiemannStateMachine/vendor/cryptids"]
 	path = RiemannStateMachine/vendor/cryptids
 	url = https://github.com/bentallea/cryptids.git
+	branch = lean-4.35-integration
