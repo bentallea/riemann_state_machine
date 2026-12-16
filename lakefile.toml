@@ -1,0 +1,26 @@
+name = "riemann_state_machine"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["RiemannStateMachine"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[require]]
+name = "GRH"
+path = "RiemannStateMachine/vendor/grh-lean/grh-compact"
+
+[[require]]
+name = "Cryptids"
+path = "RiemannStateMachine/vendor/cryptids"
+
+[[lean_lib]]
+name = "RiemannStateMachine"

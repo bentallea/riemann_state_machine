@@ -1,0 +1,6 @@
+[submodule "RiemannStateMachine/vendor/grh-lean"]
+	path = RiemannStateMachine/vendor/grh-lean
+	url = https://github.com/lsernau/grh-lean.git
+[submodule "RiemannStateMachine/vendor/cryptids"]
+	path = RiemannStateMachine/vendor/cryptids
+	url = https://github.com/google-deepmind/cryptids.git
